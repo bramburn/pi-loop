@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** pi is no longer maintained — development has moved to [qi](https://github.com/bramburn/qi).
+
 <p align="center">
 <h1 align="center">@bramburn/pi-loop</h1>
 <h6 align="center">Cron and event loops for the pi coding agent. Scheduled re-wakes, idle-driven dynamic goal loops, event-triggered agents, and per-session bindings.</h6>
